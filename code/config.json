@@ -1,0 +1,3 @@
+{
+    "speaker_mode" : ["round_robin", "auto", "random", "manual"]
+}

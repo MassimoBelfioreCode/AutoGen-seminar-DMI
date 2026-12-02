@@ -19,5 +19,6 @@ Inside the `/code` directory you can find an example (code/conv_agents.py) in py
 
 For help --> [documentation](https://docs.ag2.ai/)
 
-(If you don't want create the virtual env. using anaconda, you can install autogen directly with the command `pip install "pyautogen~=0.2.35"`
+(If you don't want create the virtual env. using anaconda, you can install autogen directly with the command)
+ `pip install "pyautogen~=0.2.35"`
 

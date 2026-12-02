@@ -11,7 +11,7 @@ Inside the code directory you can find an example (code/conv_agents.py) in pytho
 
 * `conda create -n autogen python=3.11 -y`
 
-* attivate l'ambiente con `conda activate autogen`
+* ok, activate the created environment with: `conda activate autogen`
 
 * `pip install "pyautogen~=0.2.0"` 
 

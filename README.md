@@ -1,7 +1,7 @@
 # AutoGen-seminar-DMI
-Repository that contain my material for the presentation on Microsoft Autogen 0.2
+Materials for my Microsoft Autogen 0.2 Presentation
 
-Inside the `/code` directory you can find an example (code/conv_agents.py) in python, where I defined two minimal AI conversable agents in Autogen used as support material for the spoken presentation.
+Inside the `/code` directory you can find an example (`code/conv_agents.py`) in python, where I defined two minimal AI conversable agents in Autogen used as support material for the spoken presentation.
 
 ### Autogen 0.2 (AG2) Installation on Linux
 
@@ -20,5 +20,6 @@ Inside the `/code` directory you can find an example (code/conv_agents.py) in py
 For help --> [documentation](https://docs.ag2.ai/)
 
 (If you don't want create the virtual env. using anaconda, you can install autogen directly with the command)
+
  `pip install "pyautogen~=0.2.35"`
 

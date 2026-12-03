@@ -22,6 +22,6 @@ For help --> [documentation](https://docs.ag2.ai/)
 (If you don't want create the virtual env. using anaconda, you can install autogen directly with the command)
 
 ```bash
-`pip install "pyautogen~=0.2.35"`
+pip install "pyautogen~=0.2.35"
 ```
 

@@ -1,5 +1,5 @@
 # AutoGen-seminar-DMI
-Materials for my Microsoft Autogen 0.2 Presentation
+Materials for my Microsoft AutoGen 0.2 Presentation
 
 Inside the `/code` directory you can find an example (`code/conv_agents.py`) in python, where I defined two minimal AI conversable agents in Autogen used as support material for the spoken presentation.
 

@@ -9,9 +9,9 @@ Inside the `/code` directory you can find an example (`code/conv_agents.py`) in 
 
 * ok, now execute the following **commands** in order:
 
-* `conda create -n autogen python=3.11 -y`
+* `conda create -n autogen_chat python=3.11 -y`
 
-* ok, activate the created environment with: `conda activate autogen`
+* ok, activate the created environment with: `conda activate autogen_chat`
 
 * `pip install "pyautogen~=0.2.35"` 
 
@@ -23,5 +23,15 @@ For help --> [documentation](https://docs.ag2.ai/)
 
 ```bash
 pip install "pyautogen~=0.2.35"
+```
+
+### API KEY CONFIGURATION
+
+For using the demo you need your OPENAI_API_KEY
+
+* Open the **shell**
+
+```bash
+export OPENAI_API_KEY="..put..your...API_key....."
 ```
 

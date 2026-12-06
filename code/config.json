@@ -1,3 +1,9 @@
 {
-    "speaker_mode" : ["round_robin", "auto", "random", "manual"]
+    "speaker_mode" : ["round_robin", "auto", "random", "manual"],
+    "weapon" : {"bow" : "Un arco per colpire i nemici all'interno di un range fino a 1000 metri per danneggiarli e rallentarli",
+                "amulet" : "Un amuleto incantato plasmato dalla lava del vulcano Sawyar per incrementare la precisione dei colpi sferrati",
+                "magic sword" : "Una spada magica con una lama di luce, forgiata dagli angeli per sconfiggere con un solo colpo i nemici colpiti",
+                "musical score" : "Uno spartito musicale per rendere i nemici sordi per l'intera durata della melodia",
+                "shield" : "Uno scudo di ferro utile per proteggersi dai colpi dei nemici",
+                "white spell" : "Una magia che rende permanentemente gli avversari ciechi e incapaci di sferrare colpi"}
 }
